@@ -14,8 +14,9 @@ What is inside my website
 4. My hobbies Section
 5. My dreams Section
 6. Fun Facts Section
-7. contact Section
-8. footer Section
+7. My Gallery Section
+8. contact Section
+9. footer Section
 
 Why i made this website
 I made this website to practice coding and learn how websites are created.i just wanted to make something simple nice and fun and also memorable like my intro because i am new here and this this my first project.
@@ -33,6 +34,7 @@ When making this website, i learned
 4. how to make cards and boxes
 5. how to use images in different parts of a webpage
 6. how to style a pagee with css
+7. how to organize my project better
 
 My message
 I am 14 years old just starting and learning web development.

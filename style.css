@@ -225,6 +225,48 @@ nav ul li a:hover {
     line-height: 1.7;
     color: #555
 }
+
+.mini-gallery
+
+
+{
+    padding:80px 0;
+    background-color:#f9f9f9;
+    text-align:center;
+
+}
+.mini-gallery h2{
+    font-size: 36px;
+    margin-bottom: 15px;
+    color: #222;
+    
+}
+
+.gallery-text{
+    font-size:36px;
+    margin-bottom: 15px;
+    color:#222;
+}
+
+.gallery-box{
+    display:flex;
+    justify-content: center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+.gallery-card{
+    width:300px;
+    background-color:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.gallery-card img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    display:block;
+}
   footer {
     background: #333;
     color: white;
