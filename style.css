@@ -159,9 +159,72 @@ nav ul li a:hover {
     border-radius: 8px;
     margin-bottom: 15px;
  }
+
+ .dreams{
+    background-color: #f1f1f1;
+    background-image: url("images/dream.png");
+    background-position: center;
+    background-size: cover;
+    padding: 80px 0; 
+    text-align: center;
+
+ }
+
+ .dreams h2{
+    font-size: 36px;
+    margin-bottom:20px;
+    color:#222;
+ }
  
+ .dreams p{
+    font-size: 18px;
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.8;
+    color: #333;
+ }
 
+ .dream-box{
+    
+ }
 
+ .fun-facts{
+    padding:80px 0;
+    background: #f1f1f1;
+    text-align: center;
+ }
+
+ .fun-facts h2{
+    font-size: 38px;
+    margin-bottom: 40px;
+    color:#222;
+ }
+ .facts-box{
+    display: flex;
+    justify-content: space-between;
+    gap:20px;
+    flex-wrap:wrap;
+ }
+ .fact-card{
+    background-color: white;
+    width: 30%;
+    padding: 30px 20px;
+    border-radius: 12px;
+    background-image: url("images/img1.jpg");
+    background-size: cover;
+    background-position: center;
+ }
+.fact-card h3{
+    font-size: 24px;
+    margin-bottom:15px;
+    color: #333;
+}
+
+.fact-card p{
+    font-size: 17px;
+    line-height: 1.7;
+    color: #555
+}
   footer {
     background: #333;
     color: white;
